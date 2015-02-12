@@ -7,4 +7,6 @@ http://tympanus.net/Development/CreativeButtons/
 ### Sections
 * Front
 * Menu (traditional or digital)
-  * Effects: http://git.blivesta.com/animsition/slide-right/
+  * Effects: 
+    * http://git.blivesta.com/animsition/slide-right/
+    * http://tympanus.net/Development/PageTransitions/
