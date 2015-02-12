@@ -1,3 +1,10 @@
-# Elementos
-## Botones
+# Elements
+## Buttons
 http://tympanus.net/Development/CreativeButtons/
+
+# Pages
+## Landing
+### Sections
+* Front
+* Menu (traditional or digital)
+  * Effects: http://git.blivesta.com/animsition/slide-right/
